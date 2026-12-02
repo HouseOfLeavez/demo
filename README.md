@@ -1,2 +1,1 @@
-chmod +x ~/.local/bin/snippet_picker.sh
-~/.local/bin/snippet_picker.sh
+sed -i '/notify-send/d' ~/.local/bin/snippet_picker.sh

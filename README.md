@@ -1,1 +1,1 @@
-mv ~/Desktop/*.txt ~/.local/share/snippets/
+sudo apt install -y zenity wl-clipboard libnotify-bin
